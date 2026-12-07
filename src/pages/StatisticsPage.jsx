@@ -983,53 +983,6 @@ export function StatisticsPage({ products, lastUpdated }) {
           </Col>
         </Row>
 
-        {/* =========================================================================
-            CADRE D’EXCELLENCE ACADÉMIQUE : ISG SOUSSE & MME HOCHLEF NEILA
-        ========================================================================= */}
-        <div
-          className="border rounded-4 p-4 text-white shadow-sm"
-          style={{
-            background: 'linear-gradient(135deg, #1d252c 0%, #0f172a 100%)',
-            borderLeft: '6px solid #e01e22',
-          }}
-        >
-          <div className="d-flex flex-wrap align-items-center justify-content-between gap-3">
-            <div className="d-flex align-items-center gap-3">
-              <div
-                className="rounded-circle d-flex align-items-center justify-content-center text-white"
-                style={{ width: '48px', height: '48px', backgroundColor: '#e01e22' }}
-              >
-                <Sparkles size={24} />
-              </div>
-              <div>
-                <h3 className="h6 fw-bold mb-1 text-white">
-                  Projet Académique Validé — Développement Web Avancé React 19
-                </h3>
-                <p className="small text-slate-300 mb-0">
-                  Étudiants : <strong>Famory TOURÉ 3LIG</strong> · Institut Supérieur de Gestion de Sousse
-                </p>
-                <p className="small text-danger-subtle mb-0">
-
-                </p>
-              </div>
-            </div>
-
-            <div className="d-flex flex-wrap gap-2">
-              <Badge bg="danger" className="p-2 fw-semibold">
-                React Router v7
-              </Badge>
-              <Badge bg="dark" className="border border-secondary p-2 fw-semibold">
-                Lifting State Up
-              </Badge>
-              <Badge bg="dark" className="border border-secondary p-2 fw-semibold">
-                SVG Charts Vectoriels
-              </Badge>
-              <Badge bg="dark" className="border border-secondary p-2 fw-semibold">
-                JWT Auth Simulation
-              </Badge>
-            </div>
-          </div>
-        </div>
       </Container>
     </div>
   );

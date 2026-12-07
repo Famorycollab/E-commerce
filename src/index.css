@@ -125,6 +125,27 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color 200ms ease, color 200ms ease;
   overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Amélioration UI : transitions fluides et élévation des cartes */
+.card,
+.product-card-mytek {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card:hover,
+.product-card-mytek:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1) !important;
+}
+
+.btn {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
 }
 
 h1,

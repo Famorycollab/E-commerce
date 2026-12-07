@@ -1,0 +1,6 @@
+{
+  "name": "ToureVape — Boutique E-Commerce Tunisie",
+  "description": "Boutique en ligne tunisienne ToureVape inspirée de Dokani.tn : pods, box mods, e-liquides et accessoires avec livraison rapide 24h-48h et paiement à la livraison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

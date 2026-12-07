@@ -171,9 +171,9 @@ export default function App() {
     return safeStorageGet(LS_THEME_KEY) === 'dark';
   });
 
-  // Authentification administrateur (Permanent par défaut ou sauvegardé)
+  // Authentification administrateur (déconnecté par défaut, activé uniquement à la connexion)
   const [adminToken, setAdminToken] = useState(() => {
-    return safeStorageGet(LS_TOKEN_KEY) || 'demo-jwt-token-famory-admin-2026';
+    return safeStorageGet(LS_TOKEN_KEY) || null;
   });
   const [adminUser, setAdminUser] = useState(() => {
     try {
@@ -182,12 +182,7 @@ export default function App() {
     } catch {
       // ignore
     }
-    return {
-      id: 'admin-1',
-      nom: 'Famory TOURE (Directeur Admin)',
-      email: 'admin@tourevape.tn',
-      role: 'admin',
-    };
+    return null;
   });
 
   // État de chargement et horodatage dynamique

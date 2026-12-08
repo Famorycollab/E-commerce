@@ -1,4 +1,21 @@
-﻿// Fichier App.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
+// Fichier App.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
+/**
+ *
+ * 1. LIFTING STATE UP : Les états globaux (products, cart, adminToken) sont
+ *    centralisés ici dans App.jsx et transmis aux pages/composants par props.
+ * 2. ROUTAGE SPA (React Router v7) : BrowserRouter + Routes + Route (/catalogue,
+ *    /ajouter, /modifier/:id, /commandes, /statistiques, /profil, et * pour 404).
+ * 3. HOOKS UTILISÉS :
+ *    - useState  : gérer l'état (panier, filtres, formulaires contrôlés).
+ *    - useEffect : synchroniser avec localStorage et appeler l'API Express.
+ *    - useMemo   : optimiser les calculs (filtres du catalogue, KPIs stats).
+ *    - useNavigate : rediriger vers /catalogue après ajout/modification.
+ *    - useParams : récupérer :id dans /modifier/:id.
+ * 4. IMMUABILITÉ : On ne modifie jamais un tableau directement ; on utilise
+ *    [...prev, item] pour ajouter, .filter() pour supprimer, .map() pour modifier.
+ * 5. FULL-STACK OPTIONNEL : API REST Express (server.ts) + bcryptjs + JWT
+ *    + schémas Mongoose (server/models.ts) avec repli automatique sur store.json.
+ */
 /**
  * ============================================================================
  * GUIDE RAPIDE POUR RÉPONDRE AUX QUESTIONS DE LA PROF (3LIG - ISG SOUSSE)

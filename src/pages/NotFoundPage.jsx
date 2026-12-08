@@ -3,6 +3,7 @@ import { Container, Button } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { SearchX, Home, ShoppingBag } from 'lucide-react';
 
+// Page 404 : affichée quand l'utilisateur tape une URL qui n'existe pas
 export function NotFoundPage() {
   return (
     <Container fluid="xl" className="py-5">

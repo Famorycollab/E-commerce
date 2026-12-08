@@ -1,3 +1,4 @@
+﻿// Composant ProductImagePlaceholder : affichage de l'image produit avec icône de secours
 import React, { useState } from 'react';
 import { Package } from 'lucide-react';
 

@@ -1,3 +1,4 @@
+﻿// Composant AdminLoginModal : fenêtre de connexion administrateur (JWT)
 import React, { useState } from 'react';
 import { Modal, Form, Button, Alert } from 'react-bootstrap';
 import { ShieldCheck, KeyRound } from 'lucide-react';

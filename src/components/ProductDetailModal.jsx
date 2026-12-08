@@ -1,3 +1,4 @@
+﻿// Composant ProductDetailModal : fiche détaillée d'un produit avec choix de quantité
 import React, { useState, useEffect } from 'react';
 import { Modal, Row, Col, Button, Badge, Form, Card, ProgressBar } from 'react-bootstrap';
 import {

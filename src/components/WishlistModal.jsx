@@ -1,3 +1,4 @@
+﻿// Composant WishlistModal : liste des produits favoris enregistrés par le client
 import React from 'react';
 import { Modal, Button, ListGroup } from 'react-bootstrap';
 import { Heart, ShoppingBag, Trash2 } from 'lucide-react';

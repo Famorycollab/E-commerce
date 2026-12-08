@@ -1,3 +1,4 @@
+﻿// Composant StoreNavbar : barre de navigation principale, recherche, panier et menu mobile
 import React, { useState } from 'react';
 import { Container, Button, Badge } from 'react-bootstrap';
 import { Link, useLocation, useNavigate } from 'react-router-dom';

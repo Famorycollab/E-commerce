@@ -1,3 +1,4 @@
+﻿// Composant FloatingQuickActions : bouton flottant d'accès rapide (Quiz, Roue, Comparateur, Mode sombre)
 import React, { useState } from 'react';
 import { Button, Badge } from 'react-bootstrap';
 import {

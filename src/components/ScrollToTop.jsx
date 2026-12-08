@@ -1,3 +1,4 @@
+﻿// Composant ScrollToTop : remonte automatiquement en haut de la page lors du changement de route
 import React, { useState, useEffect } from 'react';
 import { Button } from 'react-bootstrap';
 import { ArrowUp } from 'lucide-react';

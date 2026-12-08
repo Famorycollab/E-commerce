@@ -1,3 +1,4 @@
+﻿// Composant StudentProjectGuideModal : fenêtre d'information sur le projet
 import React, { useState } from 'react';
 import { Modal, Button, Badge, Row, Col, Card, Nav, Tab, Accordion, Table } from 'react-bootstrap';
 import {

@@ -1,3 +1,4 @@
+﻿// Composant PromoWheelModal : roue de la fortune interactive pour gagner un code promo
 import React, { useState } from 'react';
 import { Card, Button, Badge } from 'react-bootstrap';
 import { Sparkles, Check, Gift } from 'lucide-react';

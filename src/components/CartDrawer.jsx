@@ -1,3 +1,4 @@
+﻿// Composant CartDrawer : tiroir latéral du panier avec calcul du total et code promo
 import React, { useState } from 'react';
 import {
   Offcanvas,

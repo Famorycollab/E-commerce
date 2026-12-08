@@ -1,3 +1,4 @@
+﻿// Composant StarRating : affichage des étoiles de notation et du nombre d'avis
 import React from 'react';
 import { Star } from 'lucide-react';
 

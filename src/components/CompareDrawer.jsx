@@ -1,3 +1,4 @@
+﻿// Composant CompareDrawer : comparateur côte-à-côte des produits sélectionnés
 import React from 'react';
 import { Offcanvas, Button, Table, Badge } from 'react-bootstrap';
 import { GitCompareArrows, Trash2, ShoppingBag } from 'lucide-react';

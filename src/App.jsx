@@ -19,7 +19,6 @@ import { CompareDrawer } from './components/CompareDrawer.jsx';
 import { ScrollToTop } from './components/ScrollToTop.jsx';
 import { PromoWheelModal } from './components/PromoWheelModal.jsx';
 import { VapeQuizModal } from './components/VapeQuizModal.jsx';
-import { StudentProjectGuideModal } from './components/StudentProjectGuideModal.jsx';
 import { InvoiceModal } from './components/InvoiceModal.jsx';
 import { FloatingQuickActions } from './components/FloatingQuickActions.jsx';
 
@@ -197,7 +196,6 @@ export default function App() {
   const [showAdminLogin, setShowAdminLogin] = useState(false);
   const [showPromoWheel, setShowPromoWheel] = useState(false);
   const [showQuiz, setShowQuiz] = useState(false);
-  const [showStudentGuide, setShowStudentGuide] = useState(false);
   const [invoiceOrder, setInvoiceOrder] = useState(null);
   const [detailProduct, setDetailProduct] = useState(null);
   const [toastMessage, setToastMessage] = useState(null);
@@ -527,7 +525,7 @@ export default function App() {
           onOpenAdminLogin={() => setShowAdminLogin(true)}
           onOpenPromoWheel={() => setShowPromoWheel(true)}
           onOpenQuiz={() => setShowQuiz(true)}
-          onOpenStudentGuide={() => setShowStudentGuide(true)}
+          onOpenStudentGuide={() => {}}
           onLogoutAdmin={handleLogoutAdmin}
         />
 
@@ -549,7 +547,7 @@ export default function App() {
                   onRateProduct={handleRateProduct}
                   onViewDetail={(p) => setDetailProduct(p)}
                   onDeleteProduct={handleDeleteProduct}
-                  onOpenStudentGuide={() => setShowStudentGuide(true)}
+                  onOpenStudentGuide={() => {}}
                 />
               }
             />
@@ -699,10 +697,6 @@ export default function App() {
         />
 
         {/* Modale Dossier Étudiant ISG-Sousse Soutenance */}
-        <StudentProjectGuideModal
-          show={showStudentGuide}
-          onClose={() => setShowStudentGuide(false)}
-        />
 
         {/* Modale Facture / Bon de commande imprimable */}
         <InvoiceModal
@@ -713,7 +707,7 @@ export default function App() {
 
         {/* Menu Flottant d'Actions Rapides (Speed Dial) */}
         <FloatingQuickActions
-          onOpenStudentGuide={() => setShowStudentGuide(true)}
+          onOpenStudentGuide={() => {}}
           onOpenQuiz={() => setShowQuiz(true)}
           onOpenPromoWheel={() => setShowPromoWheel(true)}
           onOpenCompare={() => setShowCompare(true)}

@@ -983,6 +983,84 @@ export function StatisticsPage({ products, lastUpdated }) {
           </Col>
         </Row>
 
+        {/* =========================================================================
+            WIDGET EXCLUSIF : MATRICE DÉCISIONNELLE & SANTÉ DU CATALOGUE
+        ========================================================================= */}
+        <Row className="g-4 mt-2">
+          <Col lg={7}>
+            <div className="bg-white border rounded-4 p-4 shadow-sm h-100">
+              <div className="d-flex justify-content-between align-items-center mb-3">
+                <h3 className="h6 fw-bold mb-0 text-dark">
+                  🏆 Top 3 Produits à Forte Valeur en Stock
+                </h3>
+                <Badge bg="danger">Analyse Valeur</Badge>
+              </div>
+              {(() => {
+                const totalStockVal = products.reduce(
+                  (acc, p) => acc + Number(p.prixTnd || 0) * Number(p.stock || 0),
+                  0
+                ) || 1;
+                const top3 = [...products]
+                  .sort(
+                    (a, b) =>
+                      Number(b.prixTnd || 0) * Number(b.stock || 0) -
+                      Number(a.prixTnd || 0) * Number(a.stock || 0)
+                  )
+                  .slice(0, 3);
+                return top3.map((p, idx) => {
+                  const val = Number(p.prixTnd || 0) * Number(p.stock || 0);
+                  const pct = Math.min(100, Math.round((val / totalStockVal) * 100));
+                  return (
+                    <div key={p.id} className="mb-3">
+                      <div className="d-flex justify-content-between small fw-semibold mb-1">
+                        <span>
+                          {idx + 1}. {p.nom}
+                        </span>
+                        <span className="text-danger">
+                          {val.toFixed(0)} DT ({pct}%)
+                        </span>
+                      </div>
+                      <ProgressBar now={pct} variant={idx === 0 ? 'danger' : 'dark'} style={{ height: '10px' }} />
+                    </div>
+                  );
+                });
+              })()}
+            </div>
+          </Col>
+
+          <Col lg={5}>
+            <div className="bg-white border rounded-4 p-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div className="d-flex justify-content-between align-items-center mb-3">
+                  <h3 className="h6 fw-bold mb-0 text-dark">
+                    🩺 Indice de Santé du Catalogue
+                  </h3>
+                  <Badge bg="success">Score Global</Badge>
+                </div>
+                {(() => {
+                  const total = products.length || 1;
+                  const inStock = products.filter((p) => Number(p.stock) > 0).length;
+                  const promos = products.filter((p) => p.estFlash || p.ancienPrixTnd).length;
+                  const score = Math.min(
+                    100,
+                    Math.round((inStock / total) * 70 + (promos / total) * 30)
+                  );
+                  return (
+                    <>
+                      <div className="display-5 fw-bold text-success mb-2">{score} / 100</div>
+                      <ProgressBar now={score} variant="success" label={`${score}%`} className="mb-3" style={{ height: '18px' }} />
+                      <p className="small text-muted mb-0">
+                        <strong>{inStock}/{total}</strong> produits disponibles en stock ·{' '}
+                        <strong>{promos}</strong> offres promotionnelles actives.
+                      </p>
+                    </>
+                  );
+                })()}
+              </div>
+            </div>
+          </Col>
+        </Row>
+
       </Container>
     </div>
   );

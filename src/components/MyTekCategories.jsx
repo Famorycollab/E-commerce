@@ -3,8 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Layers } from 'lucide-react';
 
 /**
- * ============================================================================
- * COMPOSANT : MyTekCategories (Rayons Principaux avec Vraies Images Produits)
+ * COMPOSANT :  (Rayons Principaux avec Vraies Images Produits)
  * ============================================================================
  * Remplace les icônes par les vraies images produits dans les pilules rondes.
  */

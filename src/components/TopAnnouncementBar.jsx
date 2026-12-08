@@ -3,13 +3,10 @@ import { Container, Button, Badge } from 'react-bootstrap';
 import { GraduationCap, X } from 'lucide-react';
 
 /**
- * ============================================================================
+ *
  * COMPOSANT : TopAnnouncementBar
- * ============================================================================
+ * 
  * Bandeau supérieur universitaire identifiant clairement le projet étudiant :
- * - Étudiant : Famory Toure
- * - Classe : 3LIG (Licence en Informatique de Gestion)
- * - Établissement : ISG-Sousse
  */
 export function TopAnnouncementBar({ visible, onDismiss, onOpenStudentGuide }) {
   if (!visible) return null;

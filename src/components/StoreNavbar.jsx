@@ -35,9 +35,7 @@ import {
 import { PRODUCT_CATEGORIES } from '../data/initialProducts.js';
 
 /**
- * ============================================================================
  * COMPOSANT : StoreNavbar (Architecture Fidèle MyTek Tunisie / Biwex Store)
- * ============================================================================
  * Reproduction officielle :
  * 1. Top-Bar MyTek (Téléphone commercial, Showrooms, Livraison, WhatsApp, ISG Soutenance)
  * 2. Header Principal (Logo, Mega-Search avec sélecteur de rayon & mots-clés, Compte, Panier)

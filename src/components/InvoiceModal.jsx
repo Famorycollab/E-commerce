@@ -3,9 +3,7 @@ import { Modal, Button, Table, Badge, Row, Col } from 'react-bootstrap';
 import { Printer, CheckCircle2, Download, PackageCheck } from 'lucide-react';
 
 /**
- * ============================================================================
  * COMPOSANT : InvoiceModal (Facture & Bon de Livraison Imprimable)
- * ============================================================================
  * Permet au client et à l'administrateur de générer et d'imprimer une facture
  * ou un bon de commande officiel au format conforme aux normes tunisiennes.
  */
@@ -19,12 +17,12 @@ export function InvoiceModal({ show, order, onClose }) {
   const articles = order.articles || [];
   const dateStr = order.dateCreation
     ? new Date(order.dateCreation).toLocaleDateString('fr-TN', {
-        day: '2-digit',
-        month: '2-digit',
-        year: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit',
-      })
+      day: '2-digit',
+      month: '2-digit',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+    })
     : new Date().toLocaleDateString('fr-TN');
 
   return (

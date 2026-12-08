@@ -1,3 +1,4 @@
+﻿// Fichier MyTekHeroSlider.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, ArrowRight, Zap, Laptop, Headphones, Gamepad2, Tablet } from 'lucide-react';

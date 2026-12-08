@@ -1,3 +1,4 @@
+﻿// Fichier App.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useState, useEffect, useCallback } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Toast, ToastContainer } from 'react-bootstrap';

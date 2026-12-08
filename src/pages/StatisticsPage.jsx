@@ -1,3 +1,4 @@
+﻿// Fichier StatisticsPage.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useMemo, useState } from 'react';
 import {
   Container,

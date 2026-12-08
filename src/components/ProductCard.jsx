@@ -1,3 +1,4 @@
+﻿// Fichier ProductCard.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingBag, Heart, CheckCircle2, XCircle, Eye, Pencil, Trash2 } from 'lucide-react';

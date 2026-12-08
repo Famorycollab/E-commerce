@@ -1,3 +1,4 @@
+﻿// Fichier vite.config.ts : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';

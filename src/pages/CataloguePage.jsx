@@ -1,3 +1,4 @@
+﻿// Fichier CataloguePage.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useState, useEffect, useMemo } from 'react';
 import {
   Container,

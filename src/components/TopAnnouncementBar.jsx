@@ -1,3 +1,4 @@
+﻿// Fichier TopAnnouncementBar.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React from 'react';
 import { Container, Button, Badge } from 'react-bootstrap';
 import { GraduationCap, X } from 'lucide-react';

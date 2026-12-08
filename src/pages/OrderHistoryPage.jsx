@@ -1,3 +1,4 @@
+﻿// Fichier OrderHistoryPage.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useState, useEffect, useMemo } from 'react';
 import {
   Container,
@@ -155,7 +156,7 @@ export function OrderHistoryPage({ adminUser, adminToken, onOpenInvoice }) {
   const filteredOrders = useMemo(() => {
     return orders.filter((order) => {
       const term = searchTerm.trim().toLowerCase();
-      
+
       // Correspondance avec le nom, le numéro de suivi ou le téléphone
       const matchesSearch =
         term === '' ||
@@ -289,9 +290,7 @@ export function OrderHistoryPage({ adminUser, adminToken, onOpenInvoice }) {
           </Col>
         </Row>
 
-        {/* =========================================================================
-            3. BARRE DE RECHERCHE & FILTRAGE INTERACTIF
-        ========================================================================= */}
+        3. BARRE DE RECHERCHE & FILTRAGE INTERACTIF
         <div className="bg-white border rounded-4 p-3 shadow-sm mb-4">
           <Row className="g-3 align-items-center">
             {/* Champ de recherche libre */}
@@ -369,11 +368,11 @@ export function OrderHistoryPage({ adminUser, adminToken, onOpenInvoice }) {
                 {filteredOrders.map((o) => {
                   const dateStr = o.dateCreation
                     ? new Date(o.dateCreation).toLocaleDateString('fr-TN', {
-                        day: '2-digit',
-                        month: 'short',
-                        hour: '2-digit',
-                        minute: '2-digit',
-                      })
+                      day: '2-digit',
+                      month: 'short',
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })
                     : 'Aujourd\'hui';
 
                   return (

@@ -18,7 +18,6 @@ import {
  * ============================================================================
  * Permet un accès instantané et très interactif aux fonctionnalités phares
  * du projet pour impressionner lors de la démonstration / soutenance :
- * - Dossier de Présentation ISG-Sousse (Famory Toure - 3LIG)
  * - Quiz Interactif de Recommandation
  * - Roue Promo de la Fortune
  * - Comparateur de produits

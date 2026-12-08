@@ -1,3 +1,4 @@
+﻿// Fichier models.ts : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import mongoose, { Schema } from 'mongoose';
 
 /**

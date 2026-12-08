@@ -1,3 +1,4 @@
+﻿// Fichier main.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';

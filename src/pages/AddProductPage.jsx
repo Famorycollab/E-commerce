@@ -1,3 +1,4 @@
+﻿// Fichier AddProductPage.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React, { useState } from 'react';
 import { Container, Row, Col, Card, Form, Button, Alert } from 'react-bootstrap';
 import { useNavigate } from 'react-router-dom';

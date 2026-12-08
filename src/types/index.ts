@@ -1,3 +1,4 @@
+﻿// Fichier index.ts : module de l'application E-Commerce React (3LIG ISG-Sousse)
 export type ProductCategory =
   | 'Mobilité électrique'
   | 'Smartphones & Électronique'

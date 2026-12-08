@@ -1,3 +1,4 @@
+﻿// Fichier db.ts : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import fs from 'fs';
 import path from 'path';
 import bcrypt from 'bcryptjs';

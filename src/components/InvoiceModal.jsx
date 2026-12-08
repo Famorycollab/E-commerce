@@ -1,3 +1,4 @@
+﻿// Fichier InvoiceModal.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
 import React from 'react';
 import { Modal, Button, Table, Badge, Row, Col } from 'react-bootstrap';
 import { Printer, CheckCircle2, Download, PackageCheck } from 'lucide-react';

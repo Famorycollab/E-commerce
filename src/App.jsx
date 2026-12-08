@@ -1,14 +1,32 @@
 ﻿// Fichier App.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
+/**
+ * ============================================================================
+ * GUIDE RAPIDE POUR RÉPONDRE AUX QUESTIONS DE LA PROF (3LIG - ISG SOUSSE)
+ * ============================================================================
+ * 1. LIFTING STATE UP : Les états globaux (products, cart, adminToken) sont
+ *    centralisés ici dans App.jsx et transmis aux pages/composants par props.
+ * 2. ROUTAGE SPA (React Router v7) : BrowserRouter + Routes + Route (/catalogue,
+ *    /ajouter, /modifier/:id, /commandes, /statistiques, /profil, et * pour 404).
+ * 3. HOOKS UTILISÉS :
+ *    - useState  : gérer l'état (panier, filtres, formulaires contrôlés).
+ *    - useEffect : synchroniser avec localStorage et appeler l'API Express.
+ *    - useMemo   : optimiser les calculs (filtres du catalogue, KPIs stats).
+ *    - useNavigate : rediriger vers /catalogue après ajout/modification.
+ *    - useParams : récupérer :id dans /modifier/:id.
+ * 4. IMMUABILITÉ : On ne modifie jamais un tableau directement ; on utilise
+ *    [...prev, item] pour ajouter, .filter() pour supprimer, .map() pour modifier.
+ * 5. FULL-STACK OPTIONNEL : API REST Express (server.ts) + bcryptjs + JWT
+ *    + schémas Mongoose (server/models.ts) avec repli automatique sur store.json.
+ * ============================================================================
+ */
 import React, { useState, useEffect, useCallback } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Toast, ToastContainer } from 'react-bootstrap';
 import { INITIAL_PRODUCTS } from './data/initialProducts.js';
 
-// ============================================================================
 // COMPOSANTS DE PRÉSENTATION (src/components/)
 // Découpage strict selon les consignes : composants réutilisables recevant
 // leurs données et callbacks exclusivement via les props.
-// ============================================================================
 import { TopAnnouncementBar } from './components/TopAnnouncementBar.jsx';
 import { StoreNavbar } from './components/StoreNavbar.jsx';
 import { MyTekFooter } from './components/MyTekFooter.jsx';
@@ -526,7 +544,7 @@ export default function App() {
           onOpenAdminLogin={() => setShowAdminLogin(true)}
           onOpenPromoWheel={() => setShowPromoWheel(true)}
           onOpenQuiz={() => setShowQuiz(true)}
-          onOpenStudentGuide={() => {}}
+          onOpenStudentGuide={() => { }}
           onLogoutAdmin={handleLogoutAdmin}
         />
 
@@ -548,7 +566,7 @@ export default function App() {
                   onRateProduct={handleRateProduct}
                   onViewDetail={(p) => setDetailProduct(p)}
                   onDeleteProduct={handleDeleteProduct}
-                  onOpenStudentGuide={() => {}}
+                  onOpenStudentGuide={() => { }}
                 />
               }
             />
@@ -708,7 +726,7 @@ export default function App() {
 
         {/* Menu Flottant d'Actions Rapides (Speed Dial) */}
         <FloatingQuickActions
-          onOpenStudentGuide={() => {}}
+          onOpenStudentGuide={() => { }}
           onOpenQuiz={() => setShowQuiz(true)}
           onOpenPromoWheel={() => setShowPromoWheel(true)}
           onOpenCompare={() => setShowCompare(true)}

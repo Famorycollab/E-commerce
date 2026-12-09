@@ -8,29 +8,30 @@ import { ProductImagePlaceholder } from './ProductImagePlaceholder.jsx';
 const QUESTIONS = [
   {
     id: 1,
-    titre: 'Quel est votre niveau d’expérience dans la vape ?',
+    titre: 'Quel type de produit High-Tech recherchez-vous ?',
     options: [
-      { label: 'Débutant (je cherche la simplicité)', cat: 'Vape & E-cigarettes', maxPrice: 160 },
-      { label: 'Intermédiaire (autonomie et saveur)', cat: 'Vape & E-cigarettes', maxPrice: 200 },
-      { label: 'Expert / Passionné (gros nuages et puissance)', cat: 'Vape & E-cigarettes', maxPrice: 300 },
+      { label: 'Smartphone 5G dernière génération', cat: 'Smartphones' },
+      { label: 'PC Portable (Travail, Études ou Gaming)', cat: 'Laptops' },
+      { label: 'Audio (Casque, Écouteurs, Enceinte)', cat: 'Audio' },
+      { label: 'Console, VR ou Accessoires Gaming', cat: 'Gaming' },
     ],
   },
   {
     id: 2,
-    titre: 'Quel équipement recherchez-vous ?',
+    titre: 'Quel est votre usage principal ?',
     options: [
-      { label: 'Pods simples et compacts', cat: 'Vape & E-cigarettes', keyword: 'Pod' },
-      { label: 'Box et kit avec clearomiseur', cat: 'Vape & E-cigarettes', keyword: 'Box' },
-      { label: 'Résistances et accessoires', cat: 'Vape & E-cigarettes', keyword: 'résistances' },
+      { label: 'Mobilité & Réseaux sociaux / Photo', keyword: 'Pro' },
+      { label: 'Études, Bureautique & Développement', keyword: 'Book' },
+      { label: 'Jeux vidéo & Haute performance', keyword: 'Gaming' },
     ],
   },
   {
     id: 3,
     titre: 'Quel est votre budget maximal ?',
     options: [
-      { label: 'Moins de 60 DT (accessoire)', maxBudget: 60 },
-      { label: 'Entre 60 DT et 150 DT (équipement compact)', maxBudget: 150 },
-      { label: 'Plus de 150 DT (équipement premium)', maxBudget: 300 },
+      { label: 'Moins de 1 000 DT (Accessoires / Audio)', maxBudget: 1000 },
+      { label: 'Entre 1 000 DT et 3 000 DT (Milieu de gamme)', maxBudget: 3000 },
+      { label: 'Plus de 3 000 DT (Haut de gamme / Flagship)', maxBudget: 15000 },
     ],
   },
 ];
@@ -54,14 +55,17 @@ export function VapeQuizModal({ show, products, onClose, onAddToCart, onViewDeta
     if (currentStep < QUESTIONS.length - 1) {
       setCurrentStep((prev) => prev + 1);
     } else {
-      // Calcul du produit recommandé
-      const targetCat = nextAnswers[0]?.cat || 'Vape & E-cigarettes';
-      const maxBudget = nextAnswers[2]?.maxBudget || 250;
+      // Calcul du produit recommandé selon la catégorie et le budget
+      const targetCat = nextAnswers[0]?.cat || 'Smartphones';
+      const maxBudget = nextAnswers[2]?.maxBudget || 5000;
 
       let matched = products.find(
         (p) => p.categorie === targetCat && p.prixTnd <= maxBudget && p.stock > 0
       );
 
+      if (!matched) {
+        matched = products.find((p) => p.categorie === targetCat && p.stock > 0);
+      }
       if (!matched) {
         matched = products.find((p) => p.stock > 0) || products[0];
       }

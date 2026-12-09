@@ -5,6 +5,7 @@ import { GitCompareArrows, Trash2, ShoppingBag } from 'lucide-react';
 import { ProductImagePlaceholder } from './ProductImagePlaceholder.jsx';
 
 export function CompareDrawer({ show, compareProducts, onClose, onRemoveCompare, onClearCompare, onAddToCart }) {
+  // Rendu JSX du composant
   return (
     <Offcanvas show={show} onHide={onClose} placement="bottom" style={{ height: 'auto', maxHeight: '70vh' }}>
       <Offcanvas.Header closeButton className="border-bottom border-slate-200">
@@ -76,6 +77,7 @@ export function CompareDrawer({ show, compareProducts, onClose, onRemoveCompare,
                       const prices = compareProducts.map((cp) => cp.prixTnd);
                       const minPrice = Math.min(...prices);
                       const isLowest = p.prixTnd === minPrice && compareProducts.length > 1;
+  // Rendu JSX du composant
                       return (
                         <td key={p.id}>
                           <span className={`fw-bold tv-tabular ${isLowest ? 'text-success' : 'text-slate-900'}`}>
@@ -105,6 +107,7 @@ export function CompareDrawer({ show, compareProducts, onClose, onRemoveCompare,
                       const stocks = compareProducts.map((cp) => cp.stock);
                       const maxStock = Math.max(...stocks);
                       const isBest = p.stock === maxStock && compareProducts.length > 1 && p.stock > 0;
+  // Rendu JSX du composant
                       return (
                         <td key={p.id}>
                           <span className={`fw-bold tv-tabular ${p.stock === 0 ? 'text-danger' : p.stock <= 5 ? 'text-warning' : 'text-success'}`}>

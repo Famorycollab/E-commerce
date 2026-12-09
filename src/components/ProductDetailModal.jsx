@@ -21,9 +21,8 @@ import {
 import { StarRating } from './StarRating.jsx';
 
 /**
- * ============================================================================
+ * 
  * COMPOSANT : ProductDetailModal (Fiche Produit Détaillée Haute Fidélité MyTek)
- * ============================================================================
  * Reproduction des standards e-commerce MyTek Tunisie / Biwex Store :
  * 1. Galerie d'image zoomée HD avec badges officiels
  * 2. Simulateur de Facilités de Paiement en Dinars (3x, 6x, 12x mois)
@@ -31,7 +30,6 @@ import { StarRating } from './StarRating.jsx';
  * 4. Disponibilité en temps réel par Showroom (Tunis, Sousse, Sfax, Nabeul)
  * 5. Commande WhatsApp directe avec message pré-rempli
  * 6. Système complet d'avis clients persistés dans le localStorage
- * ============================================================================
  */
 export function ProductDetailModal({
   product,
@@ -44,18 +42,27 @@ export function ProductDetailModal({
   onToggleCompare,
   onRateProduct,
 }) {
+  // État local React (useState)
   const [quantite, setQuantite] = useState(1);
+  // État local React (useState)
   const [selectedStorage, setSelectedStorage] = useState('256 Go');
+  // État local React (useState)
   const [selectedEcheance, setSelectedEcheance] = useState(6);
+  // État local React (useState)
   const [copiedLink, setCopiedLink] = useState(false);
 
   // Avis clients interactifs
   const [reviewerName, setReviewerName] = useState('');
+  // État local React (useState)
   const [reviewerRating, setReviewerRating] = useState(5);
+  // État local React (useState)
   const [reviewerComment, setReviewerComment] = useState('');
+  // État local React (useState)
   const [reviewsList, setReviewsList] = useState([]);
+  // État local React (useState)
   const [showReviewSuccess, setShowReviewSuccess] = useState(false);
 
+  // Effet de bord au montage ou changement de dépendance (useEffect)
   useEffect(() => {
     setQuantite(1);
     setCopiedLink(false);
@@ -106,12 +113,14 @@ export function ProductDetailModal({
     `Bonjour Biwex Store, je souhaite commander immédiatement :\n- Produit : ${product.nom}\n- Capacité : ${selectedStorage}\n- Prix : ${product.prixTnd.toFixed(2)} DT\n- Réf : ${product.id}`
   )}`;
 
+  // Gestionnaire d'événement (handleCopyLink)
   const handleCopyLink = () => {
     navigator.clipboard?.writeText(window.location.href);
     setCopiedLink(true);
     setTimeout(() => setCopiedLink(false), 2000);
   };
 
+  // Gestionnaire d'événement (handleAddReview)
   const handleAddReview = (e) => {
     e.preventDefault();
     if (!reviewerName.trim() || !reviewerComment.trim()) return;
@@ -141,6 +150,7 @@ export function ProductDetailModal({
     setTimeout(() => setShowReviewSuccess(false), 3000);
   };
 
+  // Rendu JSX du composant
   return (
     <Modal show={Boolean(product)} onHide={onClose} size="xl" centered scrollable>
       <Modal.Header closeButton className="border-bottom py-3">
@@ -277,8 +287,8 @@ export function ProductDetailModal({
                     type="button"
                     onClick={() => setSelectedStorage(cap)}
                     className={`btn btn-sm px-3 py-1.5 rounded-2 fw-semibold ${selectedStorage === cap
-                        ? 'btn-dark text-white'
-                        : 'btn-light border text-slate-700'
+                      ? 'btn-dark text-white'
+                      : 'btn-light border text-slate-700'
                       }`}
                     style={{ fontSize: '0.8rem' }}
                   >

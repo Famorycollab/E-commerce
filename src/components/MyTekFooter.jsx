@@ -17,19 +17,18 @@ import {
 } from 'lucide-react';
 
 /**
- * ============================================================================
  * COMPOSANT : MyTekFooter (Footer Officiel 4 Colonnes Style MyTek & Biwex)
- * ============================================================================
- * Reproduction exacte du footer de http://127.0.0.1:5000 :
- * - 4 colonnes d'informations officielles
  * - Bouton flottant WhatsApp avec bulle d'aide
  * - Bouton retour en haut fluide
  * - Identification académique pour la soutenance ISG-Sousse
  */
 export function MyTekFooter() {
+  // État local React (useState)
   const [showBackToTop, setShowBackToTop] = useState(false);
 
+  // Effet de bord au montage ou changement de dépendance (useEffect)
   useEffect(() => {
+  // Gestionnaire d'événement (handleScroll)
     const handleScroll = () => {
       if (window.scrollY > 300) {
         setShowBackToTop(true);
@@ -38,6 +37,7 @@ export function MyTekFooter() {
       }
     };
     window.addEventListener('scroll', handleScroll);
+  // Rendu JSX du composant
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -45,6 +45,7 @@ export function MyTekFooter() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Rendu JSX du composant
   return (
     <>
       <footer className="footer-mytek text-white mt-5 pt-5 pb-3" style={{ background: '#1d252c' }}>
@@ -184,7 +185,7 @@ export function MyTekFooter() {
 
           {/* ── FOOTER BOTTOM STYLE SITE RÉEL ── */}
           <div className="pt-3 border-top border-slate-700 d-flex flex-wrap align-items-center justify-content-between gap-3 small text-slate-400"
-               style={{ fontSize: '0.75rem' }}>
+            style={{ fontSize: '0.75rem' }}>
             <div>
               © 2026 <strong>Biwex Store Tunisie</strong> (biwex.tn) — Tous droits réservés. Vente en ligne Matériel Informatique & High-Tech en Tunisie.
             </div>

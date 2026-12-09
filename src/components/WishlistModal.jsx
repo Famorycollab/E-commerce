@@ -11,6 +11,7 @@ export function WishlistModal({
   onAddToCart,
   onRemoveWishlist,
 }) {
+  // Rendu JSX du composant
   return (
     <Modal show={show} onHide={onClose} centered>
       <Modal.Header closeButton className="border-bottom border-slate-200">

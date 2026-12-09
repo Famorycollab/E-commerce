@@ -5,15 +5,14 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ShieldCheck, GraduationCap, BookOpen, Award } from 'lucide-react';
 
 /**
- * ============================================================================
  * COMPOSANT : StoreFooter
- * ============================================================================
  * Pied de page responsive (React-Bootstrap Container, Row, Col).
  * Intègre un bloc académique institutionnel d'identification de l'étudiant
  *  les liens de navigation SPA
  * et les garanties commerciales de la boutique ToureVape.
  */
 export function StoreFooter() {
+  // Rendu JSX du composant
   return (
     <footer className="bg-white border-top border-slate-200 mt-5 pt-5 pb-4 text-slate-600">
       <Container fluid="xl">

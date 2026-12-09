@@ -10,12 +10,16 @@ const COUPONS = [
 ];
 
 export function PromoWheelModal({ show, onClose, onApplyCoupon }) {
+  // État local React (useState)
   const [spinning, setSpinning] = useState(false);
+  // État local React (useState)
   const [wonCoupon, setWonCoupon] = useState(null);
+  // État local React (useState)
   const [copied, setCopied] = useState(false);
 
   if (!show) return null;
 
+  // Gestionnaire d'événement (handleSpin)
   const handleSpin = () => {
     if (spinning) return;
     setSpinning(true);
@@ -29,6 +33,7 @@ export function PromoWheelModal({ show, onClose, onApplyCoupon }) {
     }, 1800);
   };
 
+  // Gestionnaire d'événement (handleCopyAndApply)
   const handleCopyAndApply = () => {
     if (!wonCoupon) return;
     if (onApplyCoupon) onApplyCoupon(wonCoupon);
@@ -38,6 +43,7 @@ export function PromoWheelModal({ show, onClose, onApplyCoupon }) {
     }, 1200);
   };
 
+  // Rendu JSX du composant
   return (
     <div
       className="position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"

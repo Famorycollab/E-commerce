@@ -4,11 +4,16 @@ import { Modal, Form, Button, Alert } from 'react-bootstrap';
 import { ShieldCheck, KeyRound } from 'lucide-react';
 
 export function AdminLoginModal({ show, onClose, onLoginSuccess }) {
+  // État local React (useState)
   const [email, setEmail] = useState('');
+  // État local React (useState)
   const [password, setPassword] = useState('');
+  // État local React (useState)
   const [loading, setLoading] = useState(false);
+  // État local React (useState)
   const [errorMsg, setErrorMsg] = useState(null);
 
+  // Gestionnaire d'événement (handleSubmit)
   const handleSubmit = async (e) => {
     e.preventDefault();
     setErrorMsg(null);
@@ -76,6 +81,7 @@ export function AdminLoginModal({ show, onClose, onLoginSuccess }) {
     setPassword('ToureVape2026!');
   };
 
+  // Gestionnaire d'événement (handleQuickAdminLogin)
   const handleQuickAdminLogin = () => {
     onLoginSuccess('demo-local-jwt-token', {
       id: 'admin-1',
@@ -88,6 +94,7 @@ export function AdminLoginModal({ show, onClose, onLoginSuccess }) {
     onClose();
   };
 
+  // Rendu JSX du composant
   return (
     <Modal show={show} onHide={onClose} centered>
       <Modal.Header closeButton className="border-bottom border-slate-200">

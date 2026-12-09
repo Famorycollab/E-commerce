@@ -5,7 +5,6 @@ import { ArrowRight, Layers } from 'lucide-react';
 
 /**
  * COMPOSANT :  (Rayons Principaux avec Vraies Images Produits)
- * ============================================================================
  * Remplace les icônes par les vraies images produits dans les pilules rondes.
  */
 export function MyTekCategories({ products = [] }) {
@@ -19,6 +18,7 @@ export function MyTekCategories({ products = [] }) {
     { name: 'Accessoires', image: '/src/assets/images/gopro_real.jpg', label: 'Accessoires' },
   ];
 
+  // Rendu JSX du composant
   return (
     <section className="popular-cats-section">
       <div className="section-heading-mytek">
@@ -40,6 +40,7 @@ export function MyTekCategories({ products = [] }) {
         {categoriesConfig.map((cat) => {
           const count = products.filter((p) => p.categorie === cat.name).length;
 
+  // Rendu JSX du composant
           return (
             <Link
               key={cat.name}

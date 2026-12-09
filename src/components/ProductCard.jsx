@@ -41,6 +41,7 @@ export function ProductCard({
     `Bonjour Biwex Store, je souhaite commander immédiatement le produit suivant :\n- *${product.nom}*\n- Prix : ${product.prixTnd.toFixed(2)} DT\n- Réf : ${product.id}`
   )}`;
 
+  // Rendu JSX du composant
   return (
     <div className="mytek-product-card" id={`product-card-${product.id}`}>
       {/* ── Badges Promo & Disponibilité en haut ── */}

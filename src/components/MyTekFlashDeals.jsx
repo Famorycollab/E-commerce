@@ -3,10 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { ProductCard } from './ProductCard.jsx';
 
 /**
- * ============================================================================
  * COMPOSANT : MyTekFlashDeals (Ventes Flash avec Compte à Rebours Dynamique)
- * ============================================================================
- * Reproduction exacte du balisage CSS de http://127.0.0.1:5000 :
  * - .flash-deals-section
  * - .flash-deals-header
  * - .flash-deals-title & .flash-flame
@@ -46,6 +43,7 @@ export function MyTekFlashDeals({
   // Exactement les 4 produits flash demandés
   const flashProducts = priorityFlash.length >= 4 ? priorityFlash.slice(0, 4) : [...priorityFlash, ...otherFlash].slice(0, 4);
 
+  // État local React (useState)
   const [timeLeft, setTimeLeft] = useState({
     days: 2,
     hours: 14,
@@ -53,6 +51,7 @@ export function MyTekFlashDeals({
     seconds: 48,
   });
 
+  // Effet de bord au montage ou changement de dépendance (useEffect)
   useEffect(() => {
     const timer = setInterval(() => {
       setTimeLeft((prev) => {
@@ -68,6 +67,7 @@ export function MyTekFlashDeals({
         return prev;
       });
     }, 1000);
+  // Rendu JSX du composant
     return () => clearInterval(timer);
   }, []);
 
@@ -75,6 +75,7 @@ export function MyTekFlashDeals({
 
   const pad = (n) => String(n).padStart(2, '0');
 
+  // Rendu JSX du composant
   return (
     <section className="flash-deals-section" id="ventes-flash">
       <div className="flash-deals-header">

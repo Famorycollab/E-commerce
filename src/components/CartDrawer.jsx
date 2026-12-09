@@ -42,17 +42,29 @@ export function CartDrawer({
   onApplyCoupon,
   onOpenInvoice,
 }) {
+  // État local React (useState)
   const [step, setStep] = useState('cart');
+  // État local React (useState)
   const [clientNom, setClientNom] = useState('');
+  // État local React (useState)
   const [telephone, setTelephone] = useState('');
+  // État local React (useState)
   const [gouvernorat, setGouvernorat] = useState('Sousse');
+  // État local React (useState)
   const [adresse, setAdresse] = useState('');
+  // État local React (useState)
   const [codePostal, setCodePostal] = useState('4000');
+  // État local React (useState)
   const [notes, setNotes] = useState('');
+  // État local React (useState)
   const [inputCouponCode, setInputCouponCode] = useState('');
+  // État local React (useState)
   const [couponFeedback, setCouponFeedback] = useState(null);
+  // État local React (useState)
   const [submitting, setSubmitting] = useState(false);
+  // État local React (useState)
   const [errorMsg, setErrorMsg] = useState(null);
+  // État local React (useState)
   const [confirmedOrder, setConfirmedOrder] = useState(null);
 
   // Calcul du sous-total
@@ -79,6 +91,7 @@ export function CartDrawer({
   const remainingForFreeShipping = Math.max(0, FREE_SHIPPING_THRESHOLD_TND - subtotal);
   const shippingProgress = Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD_TND) * 100);
 
+  // Gestionnaire d'événement (handleClose)
   const handleClose = () => {
     if (step === 'confirmed') {
       setStep('cart');
@@ -88,6 +101,7 @@ export function CartDrawer({
     onClose();
   };
 
+  // Gestionnaire d'événement (handleApplyCoupon)
   const handleApplyCoupon = (e) => {
     e.preventDefault();
     const clean = inputCouponCode.trim().toUpperCase();
@@ -105,6 +119,7 @@ export function CartDrawer({
     }
   };
 
+  // Gestionnaire d'événement (handleSubmitOrder)
   const handleSubmitOrder = async (e) => {
     e.preventDefault();
     setErrorMsg(null);
@@ -210,6 +225,7 @@ export function CartDrawer({
     }
   };
 
+  // Rendu JSX du composant
   return (
     <Offcanvas show={show} onHide={handleClose} placement="end" style={{ width: '450px', maxWidth: '100vw' }}>
       <Offcanvas.Header closeButton className="border-bottom border-slate-200">

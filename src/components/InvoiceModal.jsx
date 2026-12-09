@@ -1,4 +1,4 @@
-﻿// Fichier InvoiceModal.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
+﻿// Fichier InvoiceModal.jsx : module de l'application E-Commerce React 
 import React from 'react';
 import { Modal, Button, Table, Badge, Row, Col } from 'react-bootstrap';
 import { Printer, CheckCircle2, Download, PackageCheck } from 'lucide-react';
@@ -11,6 +11,7 @@ import { Printer, CheckCircle2, Download, PackageCheck } from 'lucide-react';
 export function InvoiceModal({ show, order, onClose }) {
   if (!order) return null;
 
+  // Gestionnaire d'événement (handlePrint)
   const handlePrint = () => {
     window.print();
   };
@@ -26,6 +27,7 @@ export function InvoiceModal({ show, order, onClose }) {
     })
     : new Date().toLocaleDateString('fr-TN');
 
+  // Rendu JSX du composant
   return (
     <Modal show={show} onHide={onClose} size="lg" centered>
       <Modal.Header closeButton className="border-bottom border-slate-200">

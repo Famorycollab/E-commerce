@@ -13,9 +13,7 @@ import {
 } from 'lucide-react';
 
 /**
- * ============================================================================
  * COMPOSANT : FloatingQuickActions (Menu d'Actions Rapides Flottant)
- * ============================================================================
  * Permet un accès instantané et très interactif aux fonctionnalités phares
  * du projet pour impressionner lors de la démonstration / soutenance :
  * - Quiz Interactif de Recommandation
@@ -32,8 +30,10 @@ export function FloatingQuickActions({
   darkMode,
   onToggleDarkMode,
 }) {
+  // État local React (useState)
   const [isOpen, setIsOpen] = useState(false);
 
+  // Rendu JSX du composant
   return (
     <div
       className="position-fixed d-flex flex-column align-items-end"

@@ -60,11 +60,16 @@ export function StoreNavbar({
 }) {
   const location = useLocation();
   const navigate = useNavigate();
+  // État local React (useState)
   const [searchTerm, setSearchTerm] = useState('');
+  // État local React (useState)
   const [searchCategory, setSearchCategory] = useState('');
+  // État local React (useState)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  // État local React (useState)
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
 
+  // Gestionnaire d'événement (handleSearchSubmit)
   const handleSearchSubmit = (e) => {
     e.preventDefault();
     const queryParams = new URLSearchParams();
@@ -73,10 +78,12 @@ export function StoreNavbar({
     navigate(`/catalogue?${queryParams.toString()}`);
   };
 
+  // Gestionnaire d'événement (handlePopularKeyword)
   const handlePopularKeyword = (kw) => {
     navigate(`/catalogue?q=${encodeURIComponent(kw)}`);
   };
 
+  // Rendu JSX du composant
   return (
     <header className="mytek-header-wrapper w-100 shadow-sm" style={{ zIndex: 1030 }}>
       {/* ── 1. TOP BAR MYTEK OFFICIELLE ── */}
@@ -93,7 +100,7 @@ export function StoreNavbar({
           <div className="d-flex flex-wrap align-items-center gap-3 text-slate-300">
             <span className="d-inline-flex align-items-center gap-1.5">
               <Phone size={13} className="text-danger" />
-              Service Commercial : <strong className="text-white">36 360 000</strong> / <strong>54 360 846</strong>
+              Service Commercial : <strong className="text-white"></strong> / <strong>54 360 846</strong>
             </span>
             <span className="d-none d-md-inline opacity-30">|</span>
             <span className="d-none d-md-inline-flex align-items-center gap-1.5">

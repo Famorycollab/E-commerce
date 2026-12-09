@@ -4,9 +4,7 @@ import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, ArrowRight, Zap, Laptop, Headphones, Gamepad2, Tablet } from 'lucide-react';
 
 /**
- * ============================================================================
  * COMPOSANT : MyTekHeroSlider (Slider 70% + 2 Bannières Promo 30%)
- * ============================================================================
  * Reproduction fidèle à 100% de la section Hero de MyTek Tunisie & Biwex Store.
  * Notions TP démontrées :
  * - useState pour la gestion de l'index du slide actif
@@ -14,6 +12,7 @@ import { ChevronLeft, ChevronRight, ArrowRight, Zap, Laptop, Headphones, Gamepad
  * - Gestion du cleanup interval au démontage du composant
  */
 export function MyTekHeroSlider({ onSelectCategory }) {
+  // État local React (useState)
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
@@ -57,19 +56,23 @@ export function MyTekHeroSlider({ onSelectCategory }) {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slides.length);
     }, 5000);
+  // Rendu JSX du composant
     return () => clearInterval(timer);
   }, [slides.length]);
 
+  // Gestionnaire d'événement (handlePrev)
   const handlePrev = () => {
     setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
   };
 
+  // Gestionnaire d'événement (handleNext)
   const handleNext = () => {
     setCurrentSlide((prev) => (prev + 1) % slides.length);
   };
 
   const activeSlide = slides[currentSlide];
 
+  // Rendu JSX du composant
   return (
     <section className="mytek-hero-grid my-4">
       {/* ── Grand Slider Principal 70% ── */}
@@ -80,7 +83,7 @@ export function MyTekHeroSlider({ onSelectCategory }) {
         <div className="p-4 p-md-5 d-flex flex-column justify-content-between h-100" style={{ maxWidth: '64%' }}>
           <div>
             <div className="slide-badge-mytek mb-2 d-inline-block px-3 py-1 rounded-pill small fw-bold"
-                 style={{ background: 'var(--mytek-red, #e01e22)', color: '#fff', fontSize: '0.78rem' }}>
+              style={{ background: 'var(--mytek-red, #e01e22)', color: '#fff', fontSize: '0.78rem' }}>
               {activeSlide.badge}
             </div>
             <h2 className="slide-title fw-bold text-white mb-2" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', lineHeight: 1.2 }}>

@@ -4,14 +4,18 @@ import { Button } from 'react-bootstrap';
 import { ArrowUp } from 'lucide-react';
 
 export function ScrollToTop() {
+  // État local React (useState)
   const [visible, setVisible] = useState(false);
 
+  // Effet de bord au montage ou changement de dépendance (useEffect)
   useEffect(() => {
+  // Gestionnaire d'événement (handleScroll)
     const handleScroll = () => {
       setVisible(window.scrollY > 300);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
+  // Rendu JSX du composant
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -21,6 +25,7 @@ export function ScrollToTop() {
 
   if (!visible) return null;
 
+  // Rendu JSX du composant
   return (
     <Button
       onClick={scrollToTop}

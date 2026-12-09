@@ -10,9 +10,11 @@ export function ProductImagePlaceholder({
   iconSize = 28,
   style,
 }) {
+  // État local React (useState)
   const [imageError, setImageError] = useState(false);
 
   if (src && !imageError) {
+  // Rendu JSX du composant
     return (
       <img
         src={src}
@@ -25,6 +27,7 @@ export function ProductImagePlaceholder({
     );
   }
 
+  // Rendu JSX du composant
   return (
     <div
       role="img"

@@ -1,4 +1,4 @@
-﻿// Fichier TopAnnouncementBar.jsx : module de l'application E-Commerce React (3LIG ISG-Sousse)
+﻿// Fichier TopAnnouncementBar.jsx : module de l'application E-Commerce React
 import React from 'react';
 import { Container, Button, Badge } from 'react-bootstrap';
 import { GraduationCap, X } from 'lucide-react';
@@ -7,11 +7,12 @@ import { GraduationCap, X } from 'lucide-react';
  *
  * COMPOSANT : TopAnnouncementBar
  * 
- * Bandeau supérieur universitaire identifiant clairement le projet étudiant :
+ * Bandeau supérieur universitaire identifiant clairement 
  */
 export function TopAnnouncementBar({ visible, onDismiss, onOpenStudentGuide }) {
   if (!visible) return null;
 
+  // Rendu JSX du composant
   return (
     <div className="tv-announcement-bar py-1.5 border-b border-slate-800">
       <Container fluid="xl" className="d-flex align-items-center justify-content-between gap-2">
@@ -24,7 +25,6 @@ export function TopAnnouncementBar({ visible, onDismiss, onOpenStudentGuide }) {
           >
             <GraduationCap size={16} className="text-orange-400 shrink-0" aria-hidden="true" />
             <Badge bg="warning" text="dark" className="fw-bold px-2 py-0.5" style={{ fontSize: '0.7rem' }}>
-              ISG-SOUSSE · 3LIG
             </Badge>
           </div>
           <span
@@ -33,7 +33,7 @@ export function TopAnnouncementBar({ visible, onDismiss, onOpenStudentGuide }) {
             style={{ cursor: onOpenStudentGuide ? 'pointer' : 'default' }}
             title="Cliquez pour ouvrir la fiche d'évaluation"
           >
-            Mini-Projet Développement Web Avancé · <strong>Famory Toure</strong>
+            <strong>Famory Toure</strong>
           </span>
           {onOpenStudentGuide && (
             <Button

@@ -36,12 +36,16 @@ const QUESTIONS = [
 ];
 
 export function VapeQuizModal({ show, products, onClose, onAddToCart, onViewDetail }) {
+  // État local React (useState)
   const [currentStep, setCurrentStep] = useState(0);
+  // État local React (useState)
   const [answers, setAnswers] = useState({});
+  // État local React (useState)
   const [recommendation, setRecommendation] = useState(null);
 
   if (!show) return null;
 
+  // Gestionnaire d'événement (handleSelectOption)
   const handleSelectOption = (qIndex, option) => {
     const nextAnswers = { ...answers, [qIndex]: option };
     setAnswers(nextAnswers);
@@ -66,6 +70,7 @@ export function VapeQuizModal({ show, products, onClose, onAddToCart, onViewDeta
     }
   };
 
+  // Gestionnaire d'événement (handleRestart)
   const handleRestart = () => {
     setCurrentStep(0);
     setAnswers({});
@@ -74,6 +79,7 @@ export function VapeQuizModal({ show, products, onClose, onAddToCart, onViewDeta
 
   const progress = Math.min(100, (currentStep / QUESTIONS.length) * 100);
 
+  // Rendu JSX du composant
   return (
     <div
       className="position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"

@@ -5,6 +5,7 @@ import { Star } from 'lucide-react';
 export function StarRating({ value = 0, onChange, size = 18, readOnly = false }) {
   const stars = [1, 2, 3, 4, 5];
 
+  // Rendu JSX du composant
   return (
     <div className="d-inline-flex align-items-center gap-1" role="group" aria-label="Évaluation">
       {stars.map((star) => (

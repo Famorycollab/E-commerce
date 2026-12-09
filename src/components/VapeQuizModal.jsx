@@ -1,4 +1,4 @@
-﻿// Composant VapeQuizModal : quiz interactif pour recommander un produit selon le budget
+// Composant VapeQuizModal : quiz interactif pour recommander un produit selon le budget
 import React, { useState } from 'react';
 import { Card, Button, Form, ProgressBar, Badge } from 'react-bootstrap';
 import { HelpCircle, Sparkles, ArrowRight, RotateCcw, CheckCircle2 } from 'lucide-react';

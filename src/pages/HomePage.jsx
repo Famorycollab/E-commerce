@@ -22,9 +22,8 @@ import { MyTekCategories } from '../components/MyTekCategories.jsx';
 import { ProductCard } from '../components/ProductCard.jsx';
 
 /**
- * ============================================================================
- * PAGE : HomePage (Structure Native 100% Fidèle à http://127.0.0.1:5000)
- * ============================================================================
+ * PAGE : HomePage (Structure Native 100% Fidèle )
+ * 
  * Utilise directement la grille CSS `.main-shop-layout` (260px 1fr) et
  * `.mytek-products-grid` (auto-fill 230px) de MyTek Tunisie sans conflits de grille.
  */
@@ -148,9 +147,8 @@ export function HomePage({
                 <button
                   type="button"
                   onClick={() => setSelectedCategory('')}
-                  className={`sidebar-cat-link w-100 text-start border-0 bg-transparent cursor-pointer ${
-                    !selectedCategory ? 'active' : ''
-                  }`}
+                  className={`sidebar-cat-link w-100 text-start border-0 bg-transparent cursor-pointer ${!selectedCategory ? 'active' : ''
+                    }`}
                 >
                   <span className="d-flex align-items-center gap-1.5">
                     <ChevronRight size={13} /> Tous les produits
@@ -166,9 +164,8 @@ export function HomePage({
                     <button
                       type="button"
                       onClick={() => setSelectedCategory(cat)}
-                      className={`sidebar-cat-link w-100 text-start border-0 bg-transparent cursor-pointer ${
-                        isSelected ? 'active' : ''
-                      }`}
+                      className={`sidebar-cat-link w-100 text-start border-0 bg-transparent cursor-pointer ${isSelected ? 'active' : ''
+                        }`}
                     >
                       <span className="d-flex align-items-center gap-1.5">
                         <ChevronRight size={13} /> {cat}

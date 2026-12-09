@@ -70,7 +70,7 @@ export function ProductDetailModal({
 
     if (product?.id) {
       try {
-  // Persistance locale dans le navigateur (localStorage)
+        // Persistance locale dans le navigateur (localStorage)
         const stored = window.localStorage.getItem(`biwex_reviews_${product.id}`);
         if (stored) {
           setReviewsList(JSON.parse(stored));
@@ -136,7 +136,7 @@ export function ProductDetailModal({
     const updated = [newReview, ...reviewsList];
     setReviewsList(updated);
     try {
-  // Persistance locale dans le navigateur (localStorage)
+      // Persistance locale dans le navigateur (localStorage)
       window.localStorage.setItem(`biwex_reviews_${product.id}`, JSON.stringify(updated));
     } catch {
       // ignore

@@ -10,9 +10,7 @@ export function EditProductPage({ products = [], adminUser, adminToken, onUpdate
   const navigate = useNavigate();
   const { id } = useParams();
 
-  // ============================================================================
   // NOTION DU COURS : Hooks useState pour un formulaire contrôlé de mise à jour
-  // ============================================================================
   const [loading, setLoading] = useState(true);
   const [nom, setNom] = useState('');
   const [marque, setMarque] = useState('');

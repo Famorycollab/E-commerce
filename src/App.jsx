@@ -87,9 +87,7 @@ function formatTimestamp(date) {
 }
 
 /**
- * ============================================================================
  * COMPOSANT RACINE : App
- * ============================================================================
  * Notions TP démontrées :
  * 1. Lifting State Up : Centralisation de tous les états partagés au plus haut
  *    de l'arbre (products, cart, wishlist, avis, admin...).
@@ -100,9 +98,7 @@ function formatTimestamp(date) {
  * 5. Synchronisation localStorage : Rémanence des données même après rechargement.
  */
 export default function App() {
-  // --------------------------------------------------------------------------
   // 1. ÉTATS PRINCIPAUX (Lifting State Up)
-  // --------------------------------------------------------------------------
 
   // Catalogue des produits (initialisé depuis le localStorage ou la constante de base)
   const [products, setProducts] = useState(() => {

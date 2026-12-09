@@ -19,9 +19,7 @@ import { ProductCard } from '../components/ProductCard.jsx';
 import { ProductImagePlaceholder } from '../components/ProductImagePlaceholder.jsx';
 
 /**
- * ============================================================================
  * PAGE : CataloguePage
- * ============================================================================
  * Notions TP démontrées (Exigences obligatoires du cahier des charges) :
  * 1. Double filtre combiné géré avec useState :
  *    - Barre de recherche textuelle temps réel (searchTerm)

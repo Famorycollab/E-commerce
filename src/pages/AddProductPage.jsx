@@ -7,9 +7,7 @@ import { PRODUCT_CATEGORIES, STUDIO_IMAGE_PRESETS } from '../data/initialProduct
 import { ProductImagePlaceholder } from '../components/ProductImagePlaceholder.jsx';
 
 /**
- * ============================================================================
  * PAGE : AddProductPage
- * ============================================================================
  * Notions TP démontrées (Exigences obligatoires) :
  * 1. Formulaire contrôlé entièrement géré avec des hooks useState.
  * 2. Contrôles de formulaires React-Bootstrap (Form.Group, Form.Control, Form.Select).
@@ -22,10 +20,7 @@ export function AddProductPage({ adminUser, onAddProduct, onLoginSuccess }) {
   // Hook de navigation programmatique React Router
   const navigate = useNavigate();
 
-  // ============================================================================
-  // NOTION DU COURS : États contrôlés du formulaire avec le Hook useState
   // Chaque champ de saisie HTML est synchronisé avec un état local React.
-  // ============================================================================
   const [nom, setNom] = useState('');
   const [marque, setMarque] = useState('');
   const [categorie, setCategorie] = useState('Smartphones');
@@ -35,7 +30,7 @@ export function AddProductPage({ adminUser, onAddProduct, onLoginSuccess }) {
   const [specification, setSpecification] = useState('');
   const [image, setImage] = useState(
     STUDIO_IMAGE_PRESETS.find((preset) => preset.categorie === 'Smartphones')?.url ||
-      STUDIO_IMAGE_PRESETS[0].url
+    STUDIO_IMAGE_PRESETS[0].url
   );
   const [description, setDescription] = useState('');
   const [estFlash, setEstFlash] = useState(false);
@@ -78,7 +73,7 @@ export function AddProductPage({ adminUser, onAddProduct, onLoginSuccess }) {
         onLoginSuccess(data.token, data.user);
         return;
       }
-      
+
       // Fallback local direct pour le mode sans backend Express
       if (emailToUse === 'admin@tourevape.tn') {
         onLoginSuccess('demo-jwt-token-tourevape-2026', {

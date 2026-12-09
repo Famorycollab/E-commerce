@@ -1,12 +1,9 @@
 /**
- * ============================================================================
  * DONNÉES INITIALES DU CATALOGUE — BIWEX STORE TUNISIE (Style MyTek Officiel)
- * ============================================================================
  * Étudiant : Famory TOURE (Binôme : Abdoul TRAORE)
  * Classe   : 3LIG — ISG-Sousse, Tunisie
  * Matière  : Développement Web Avancé (Mme Hochlef Neila)
  * Rendu    : Projet E-Commerce Haute Performance inspiré de MyTek.tn
- * ============================================================================
  */
 
 export const PRODUCT_CATEGORIES = [

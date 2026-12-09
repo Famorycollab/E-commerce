@@ -42,7 +42,6 @@ export function TopAnnouncementBar({ visible, onDismiss, onOpenStudentGuide }) {
               onClick={onOpenStudentGuide}
               className="p-0 text-warning text-decoration-underline text-xs fw-bold"
             >
-              [Voir Fiche Soutenance]
             </Button>
           )}
         </div>

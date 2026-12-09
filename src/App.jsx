@@ -21,10 +21,9 @@ import { VapeQuizModal } from './components/VapeQuizModal.jsx';
 import { InvoiceModal } from './components/InvoiceModal.jsx';
 import { FloatingQuickActions } from './components/FloatingQuickActions.jsx';
 
-// ============================================================================
 // PAGES DU ROUTEUR (src/pages/)
 // Chaque page correspond à une route déclarée avec React Router (v7).
-// ============================================================================
+
 import { HomePage } from './pages/HomePage.jsx';
 import { CataloguePage } from './pages/CataloguePage.jsx';
 import { AddProductPage } from './pages/AddProductPage.jsx';

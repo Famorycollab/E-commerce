@@ -146,7 +146,7 @@ export function StoreFooter() {
         {/* Mentions légales & Signature étudiant ISG-Sousse */}
         <div className="d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 pt-3 small text-slate-500">
           <span>
-            © 2026 ToureVape · Projet réalisé par <strong>Famory Toure</strong> (3LIG - ISG-Sousse).
+            © 2026 ToureVape · Projet réalisé par <strong>Famory Toure</strong>
           </span>
           <span>Vente strictement réservée aux personnes majeures (18+).</span>
         </div>

@@ -9,6 +9,7 @@ const COUPONS = [
   { code: 'LIVRAISON_FREE', reduction: 8, description: 'Frais de livraison offerts (Valeur 8 DT)' },
 ];
 
+// Déclaration du composant fonctionnel avec ses props
 export function PromoWheelModal({ show, onClose, onApplyCoupon }) {
   // État local React (useState)
   const [spinning, setSpinning] = useState(false);

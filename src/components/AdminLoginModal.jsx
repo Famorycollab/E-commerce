@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { Modal, Form, Button, Alert } from 'react-bootstrap';
 import { ShieldCheck, KeyRound } from 'lucide-react';
 
+// Déclaration du composant fonctionnel avec ses props
 export function AdminLoginModal({ show, onClose, onLoginSuccess }) {
   // État local React (useState)
   const [email, setEmail] = useState('');
@@ -20,6 +21,7 @@ export function AdminLoginModal({ show, onClose, onLoginSuccess }) {
     setLoading(true);
 
     try {
+  // Requête HTTP asynchrone vers l'API Express (fetch)
       const response = await fetch('/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

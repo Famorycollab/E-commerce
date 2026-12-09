@@ -30,6 +30,7 @@ import {
   TUNISIAN_GOVERNORATES,
 } from '../data/initialProducts.js';
 
+// Déclaration du composant fonctionnel avec ses props
 export function CartDrawer({
   show,
   cart,
@@ -126,6 +127,7 @@ export function CartDrawer({
     setSubmitting(true);
 
     try {
+  // Requête HTTP asynchrone vers l'API Express (fetch)
       const response = await fetch('/api/orders', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -178,7 +180,9 @@ export function CartDrawer({
 
       // Sauvegarde immédiate dans le localStorage pour le tableau de bord admin & suivi client
       try {
+  // Persistance locale dans le navigateur (localStorage)
         const existingOrders = JSON.parse(localStorage.getItem('tourevape_orders') || '[]');
+  // Persistance locale dans le navigateur (localStorage)
         localStorage.setItem('tourevape_orders', JSON.stringify([finalOrder, ...existingOrders]));
       } catch {
         // ignore
@@ -211,7 +215,9 @@ export function CartDrawer({
       };
 
       try {
+  // Persistance locale dans le navigateur (localStorage)
         const existingOrders = JSON.parse(localStorage.getItem('tourevape_orders') || '[]');
+  // Persistance locale dans le navigateur (localStorage)
         localStorage.setItem('tourevape_orders', JSON.stringify([fallbackOrder, ...existingOrders]));
       } catch {
         // ignore

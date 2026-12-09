@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { Package } from 'lucide-react';
 
+// Déclaration du composant fonctionnel avec ses props
 export function ProductImagePlaceholder({
   label = 'Produit',
   src,

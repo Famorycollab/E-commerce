@@ -35,6 +35,7 @@ const QUESTIONS = [
   },
 ];
 
+// Déclaration du composant fonctionnel avec ses props
 export function VapeQuizModal({ show, products, onClose, onAddToCart, onViewDetail }) {
   // État local React (useState)
   const [currentStep, setCurrentStep] = useState(0);

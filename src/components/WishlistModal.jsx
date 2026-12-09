@@ -4,6 +4,7 @@ import { Modal, Button, ListGroup } from 'react-bootstrap';
 import { Heart, ShoppingBag, Trash2 } from 'lucide-react';
 import { ProductImagePlaceholder } from './ProductImagePlaceholder.jsx';
 
+// Déclaration du composant fonctionnel avec ses props
 export function WishlistModal({
   show,
   wishlistProducts,

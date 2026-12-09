@@ -6,7 +6,7 @@ import { StarRating } from './StarRating.jsx';
 
 /**
  * COMPOSANT : ProductCard (Design Professionnel Officiel MyTek Tunisie / Biwex)
- * Reproduction exacte du balisage et des classes de http://127.0.0.1:5000 :
+ * Reproduction exacte du balisage et des classes
  * - .mytek-product-card
  * - .card-badge-top (promo / nouveau / en stock)
  * - .wishlist-btn-mytek (favoris)

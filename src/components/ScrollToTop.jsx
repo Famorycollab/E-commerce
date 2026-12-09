@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { Button } from 'react-bootstrap';
 import { ArrowUp } from 'lucide-react';
 
+// Déclaration du composant fonctionnel avec ses props
 export function ScrollToTop() {
   // État local React (useState)
   const [visible, setVisible] = useState(false);

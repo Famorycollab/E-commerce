@@ -2,6 +2,7 @@
 import React from 'react';
 import { Star } from 'lucide-react';
 
+// Déclaration du composant fonctionnel avec ses props
 export function StarRating({ value = 0, onChange, size = 18, readOnly = false }) {
   const stars = [1, 2, 3, 4, 5];
 

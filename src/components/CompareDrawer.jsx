@@ -4,6 +4,7 @@ import { Offcanvas, Button, Table, Badge } from 'react-bootstrap';
 import { GitCompareArrows, Trash2, ShoppingBag } from 'lucide-react';
 import { ProductImagePlaceholder } from './ProductImagePlaceholder.jsx';
 
+// Déclaration du composant fonctionnel avec ses props
 export function CompareDrawer({ show, compareProducts, onClose, onRemoveCompare, onClearCompare, onAddToCart }) {
   // Rendu JSX du composant
   return (
